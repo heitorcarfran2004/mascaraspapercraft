@@ -10,11 +10,11 @@
 
 export const checkout = {
   /** Plano completo "Coleção Mestre" (CTA principal). */
-  master: "https://checkout.safepaysec.shop/VCCL1O8SCQ6H",
+  master: "https://pay.wiapy.com/0RN7_5YhibC",
   /** Upsell oferecido quando o usuário clica no plano básico. */
-  upsell: "https://checkout.safepaysec.shop/VCCL1O8SCQ6I",
+  upsell: "https://pay.wiapy.com/87d0vAhG-R",
   /** Plano básico (quando o usuário recusa o upsell). */
-  basic: "https://checkout.safepaysec.shop/VCCL1O8SCQ6J",
+  basic: "https://pay.wiapy.com/QMyr_UCh_b6",
 } as const;
 
 /** Para onde o navegador volta ao apertar "voltar" (back-redirect). */
@@ -34,7 +34,7 @@ export const backOffer = {
   price: "R$ 6,90",
   savings: "Economize R$ 9,00",
   /** Checkout dedicado à oferta de saída. */
-  checkout: "https://checkout.safepaysec.shop/VCCL1O8SCOFH",
+  checkout: "https://pay.wiapy.com/WWpcbaqbOSb",
 } as const;
 
 /** Pixel da UTMify usado no rastreamento de conversão. */
